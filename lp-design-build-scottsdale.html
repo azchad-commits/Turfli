@@ -534,12 +534,29 @@ html.lenis.lenis-stopped{overflow:clip}
           <button type="button" role="tab" id="tlp-tab-form" aria-selected="true" aria-controls="tlp-form">Answer a few questions</button>
           <button type="button" role="tab" id="tlp-tab-book" aria-selected="false" aria-controls="tlp-direct">Book a time now</button>
         </div>
-        <div class="prog lbl"><span id="tlp-stepno">Step 1 of 5</span><span id="tlp-steptitle">Your project</span></div>
+        <div class="prog lbl"><span id="tlp-stepno">Step 1 of 5</span><span id="tlp-steptitle">Your details</span></div>
         <div class="pbar" aria-hidden="true"><i id="tlp-pbar"></i></div>
 
         <form id="tlp-form" novalidate>
-          <!-- 1. Project type (values match the GHL form's "Project Type" field) -->
-          <fieldset class="is-active" data-title="Your project">
+          <!-- 1. Contact details first: the lead reaches GHL as soon as this step is passed,
+               so an abandoned funnel still produces a contact. -->
+          <fieldset class="is-active" data-title="Your details">
+            <legend tabindex="-1">Where should we <em>reach you?</em></legend>
+            <p class="hint">So we can call you about your project.</p>
+            <div class="fields">
+              <div class="f"><label for="tlp-first">First name</label><input id="tlp-first" name="first_name" autocomplete="given-name" required></div>
+              <div class="f"><label for="tlp-last">Last name</label><input id="tlp-last" name="last_name" autocomplete="family-name" required></div>
+            </div>
+            <div class="fields">
+              <div class="f"><label for="tlp-phone">Phone</label><input id="tlp-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+              <div class="f"><label for="tlp-email">Email</label><input id="tlp-email" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <label class="consent"><input type="checkbox" name="consent_service" value="yes"><span>By checking this box, I consent to receive non-marketing text messages from Turfli | Design + Build about my project inquiry, appointment scheduling and project updates. Message frequency varies, message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
+            <label class="consent"><input type="checkbox" name="consent_marketing" value="yes"><span>By checking this box, I consent to receive marketing and promotional messages including special offers, seasonal promotions and service updates, from Turfli | Design + Build at the phone number provided. Frequency may vary. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
+            <p class="legal"><a href="https://turfli.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a> &middot; <a href="https://turfli.com/terms/" target="_blank" rel="noopener">Terms of Service</a></p>
+          </fieldset>
+
+          <fieldset data-title="Your project">
             <legend tabindex="-1">What are you <em>planning?</em></legend>
             <p class="hint">Pick the one that fits best.</p>
             <div class="opts">
@@ -556,7 +573,6 @@ html.lenis.lenis-stopped{overflow:clip}
             </div>
           </fieldset>
 
-          <!-- 2. Timeline -->
           <fieldset data-title="Timeline">
             <legend tabindex="-1">When would you like to <em>start?</em></legend>
             <p class="hint">Pick the closest fit.</p>
@@ -570,7 +586,6 @@ html.lenis.lenis-stopped{overflow:clip}
             </div>
           </fieldset>
 
-          <!-- 3. Budget -->
           <fieldset data-title="Investment">
             <legend tabindex="-1">What investment are you <em>considering?</em></legend>
             <p class="hint">This helps us shape a design that fits. A range is fine.</p>
@@ -585,7 +600,6 @@ html.lenis.lenis-stopped{overflow:clip}
             </div>
           </fieldset>
 
-          <!-- 4. Location -->
           <fieldset data-title="Location">
             <legend tabindex="-1">Where is the <em>project?</em></legend>
             <p class="hint">So we can confirm we serve your area.</p>
@@ -595,17 +609,7 @@ html.lenis.lenis-stopped{overflow:clip}
             </div>
           </fieldset>
 
-          <!-- 5. Contact details = the REAL GHL form, prefilled with steps 1-4.
-               The visitor presses GHL's own submit button, so it is a normal GHL form submission. -->
-          <fieldset data-title="Your details">
-            <legend tabindex="-1">Where should we <em>reach you?</em></legend>
-            <p class="hint">Enter your details and submit to see available consultation times.</p>
-            <div class="ghl-wrap">
-              <iframe src="about:blank" style="width:100%;height:900px;border:none;border-radius:4px" id="inline-pBXIf4jdI4HacXNjjNge" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Google Ads - Design-Build LP Form (DRAFT)" data-height="900" data-layout-iframe-id="inline-pBXIf4jdI4HacXNjjNge" data-form-id="pBXIf4jdI4HacXNjjNge" title="Your contact details"></iframe>
-            </div>
-          </fieldset>
-
-          <div class="err" id="tlp-err" role="alert" aria-live="polite"></div>
+<div class="err" id="tlp-err" role="alert" aria-live="polite"></div>
           <div class="nav">
             <button type="button" class="back" id="tlp-back" hidden>&larr; Back</button>
             <button type="submit" class="btn btn--ink" id="tlp-next">Continue <span class="arrow">&rarr;</span></button>
@@ -663,22 +667,14 @@ html.lenis.lenis-stopped{overflow:clip}
 (function () {
   /* ================= CONFIG ================= */
   var CONFIG = {
-    // Your GHL form (step 5 shows it, prefilled with the answers from steps 1-4)
-    ghlFormId: 'pBXIf4jdI4HacXNjjNge',
-    ghlFormUrl: 'https://link.turfli.com/widget/form/pBXIf4jdI4HacXNjjNge',
-    // "Query Key" of each GHL form field we prefill (Form Builder > field > Query Key)
-    ghlFields: {
-      projectType: 'project_type',
-      budget: 'question_1:_what_is_your_estimated_project_budget?',
-      timeline: 'question_2:_when_are_you_planning_to_start_your_project?',
-      city: 'your_city_/_neighborhood'
-    },
     // GHL calendar booking link
     calendarUrl: 'https://link.turfli.com/widget/booking/78ftmuqatp9noPexyeBX',
     // Pass name / email / phone into the calendar so the lead doesn't retype them
     prefillCalendar: true,
     formName: 'Google Ads - Design-Build LP Form',
-    // Pushed to window.dataLayer when the GHL form is submitted (use as a GTM trigger)
+    // Same-origin Netlify function that forwards the lead to GoHighLevel
+    webhookPath: '/.netlify/functions/ghl-forward',
+    // Pushed to window.dataLayer on a completed submission (use as a GTM trigger)
     conversionEvent: 'turfli_lead_submit',
     // Optional direct Google Ads conversion, e.g. 'AW-123456789/AbCdEfGhIj'
     gadsSendTo: ''
@@ -876,28 +872,29 @@ html.lenis.lenis-stopped{overflow:clip}
     new IntersectionObserver(function (en) { mcta.classList.toggle('hide', en[0].isIntersecting); }).observe(consult);
   }
 
-  /* ---- Step form: steps 1-4 here, step 5 = the real GHL form ---- */
+  /* ---- Step form: step 1 captures the contact, steps 2-5 qualify them ----
+     The contact is forwarded to GoHighLevel the moment step 1 is passed, so a
+     visitor who abandons the funnel still arrives as a lead. The remaining
+     answers are sent on the final submit and land on the same contact. ---- */
   var form = $('#tlp-form'), card = $('#tlp-card');
   var steps = $$('fieldset', form), LAST = steps.length - 1;
   var nextBtn = $('#tlp-next'), backBtn = $('#tlp-back'), errBox = $('#tlp-err');
-  var ghlFrame = document.getElementById('inline-' + CONFIG.ghlFormId);
-  var ghlOrigin = new URL(CONFIG.ghlFormUrl).origin;
-  var cur = 0, submitted = false;
+  var cur = 0, submitted = false, leadSent = false;
 
   function setErr(msg) { errBox.textContent = msg || ''; }
   function vals(name) { return $$('[name="' + name + '"]:checked', form).map(function (i) { return i.value; }); }
   function val(name) { var el = form.elements[name]; return el ? String(el.value || '').trim() : ''; }
+  function checked(name) { var el = form.elements[name]; return !!(el && el.checked); }
 
   function show(i, focus) {
     steps[cur].classList.remove('is-active');
     cur = i;
-    if (cur === LAST) loadGhlForm();
     steps[cur].classList.add('is-active');
     $('#tlp-stepno').textContent = 'Step ' + (cur + 1) + ' of ' + steps.length;
     $('#tlp-steptitle').textContent = steps[cur].getAttribute('data-title');
     $('#tlp-pbar').style.width = ((cur + 1) / steps.length * 100) + '%';
     backBtn.hidden = cur === 0;
-    nextBtn.hidden = cur === LAST; // step 5 uses the GHL form's own submit button
+    nextBtn.firstChild.nodeValue = (cur === LAST ? 'Submit ' : 'Continue ');
     setErr('');
     if (focus) {
       var lg = $('legend', steps[cur]);
@@ -907,19 +904,71 @@ html.lenis.lenis-stopped{overflow:clip}
     }
   }
 
-  function mark(el, bad) { el.closest('.f').classList.toggle('bad', bad); el.setAttribute('aria-invalid', bad ? 'true' : 'false'); }
+  function mark(el, bad) { var f = el.closest('.f'); if (f) f.classList.toggle('bad', bad); el.setAttribute('aria-invalid', bad ? 'true' : 'false'); }
+
+  var RE_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function digits(v) { return String(v || '').replace(/\D/g, ''); }
 
   function validate(i) {
-    if (i === 0 && !vals('project_type').length) return 'Please choose a project type.';
-    if (i === 1 && !vals('timeline').length) return 'Please choose a timeline.';
-    if (i === 2 && !vals('budget').length) return 'Please choose a range (or "Not sure yet").';
-    if (i === 3) {
+    if (i === 0) {
+      var fn = form.elements.first_name, ln = form.elements.last_name,
+          ph = form.elements.phone, em = form.elements.email;
+      mark(fn, !fn.value.trim()); mark(ln, !ln.value.trim());
+      mark(ph, digits(ph.value).length < 10); mark(em, !RE_EMAIL.test(em.value.trim()));
+      if (!fn.value.trim()) { fn.focus(); return 'Please enter your first name.'; }
+      if (!ln.value.trim()) { ln.focus(); return 'Please enter your last name.'; }
+      if (digits(ph.value).length < 10) { ph.focus(); return 'Please enter a 10-digit phone number.'; }
+      if (!RE_EMAIL.test(em.value.trim())) { em.focus(); return 'Please enter a valid email address.'; }
+      if (!checked('consent_service')) return 'Please tick the first box so we can text you about your project.';
+    }
+    if (i === 1 && !vals('project_type').length) return 'Please choose a project type.';
+    if (i === 2 && !vals('timeline').length) return 'Please choose a timeline.';
+    if (i === 3 && !vals('budget').length) return 'Please choose a range (or "Not sure yet").';
+    if (i === 4) {
       var city = form.elements.city, zip = form.elements.postal_code;
       mark(city, !city.value.trim()); mark(zip, !/^\d{5}$/.test(zip.value.trim()));
       if (!city.value.trim()) { city.focus(); return 'Please enter your city or neighborhood.'; }
       if (!/^\d{5}$/.test(zip.value.trim())) { zip.focus(); return 'Please enter a 5-digit ZIP code.'; }
     }
     return '';
+  }
+
+  function payload(partial) {
+    var p = {
+      form_name: CONFIG.formName,
+      first_name: val('first_name'),
+      last_name: val('last_name'),
+      name: [val('first_name'), val('last_name')].filter(Boolean).join(' '),
+      phone: val('phone'),
+      email: val('email'),
+      consent_service: checked('consent_service') ? 'yes' : 'no',
+      consent_marketing: checked('consent_marketing') ? 'yes' : 'no',
+      project_type: vals('project_type')[0] || '',
+      timeline: vals('timeline')[0] || '',
+      budget: vals('budget')[0] || '',
+      city: val('city'),
+      postal_code: val('postal_code'),
+      stage: partial ? 'contact captured' : 'completed',
+      page_url: location.href
+    };
+    ATTR_KEYS.forEach(function (k) { if (attr[k]) p[k] = attr[k]; });
+    return p;
+  }
+
+  // Same-origin POST, so no preflight and nothing is dropped on navigation.
+  function sendLead(partial) {
+    var body;
+    try { body = JSON.stringify(payload(partial)); } catch (e) { return; }
+    try {
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(CONFIG.webhookPath, new Blob([body], { type: 'application/json' }));
+        return;
+      }
+      fetch(CONFIG.webhookPath, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: body, keepalive: true
+      })['catch'](function () {});
+    } catch (e) {}
   }
 
   // Auto-advance on single-choice steps
@@ -937,46 +986,19 @@ html.lenis.lenis-stopped{overflow:clip}
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (cur >= LAST) return;
     var msg = validate(cur);
     if (msg) { setErr(msg); return; }
-    show(cur + 1, true);
-  });
 
-  // Build the GHL form URL with steps 1-4 prefilled (GHL fills fields from their Query Keys)
-  function ghlUrl() {
-    var u = new URL(CONFIG.ghlFormUrl), F = CONFIG.ghlFields;
-    var put = function (k, v) { if (k && v) u.searchParams.set(k, v); };
-    put(F.projectType, vals('project_type')[0]);
-    put(F.budget, vals('budget')[0]);
-    put(F.timeline, vals('timeline')[0]);
-    put(F.city, [val('city'), val('postal_code')].filter(Boolean).join(', '));
-    ATTR_KEYS.forEach(function (k) { put(k, attr[k]); }); // ad attribution
-    return u.toString();
-  }
-  function loadGhlForm() {
-    if (!ghlFrame) return;
-    var url = ghlUrl();
-    if (ghlFrame.getAttribute('src') !== url) ghlFrame.setAttribute('src', url);
-  }
+    // Contact captured: forward to GoHighLevel straight away.
+    if (cur === 0 && !leadSent) { leadSent = true; sendLead(true); }
 
-  // The GHL form tells the page when a submission succeeded: ["set-sticky-contacts", "_ud", "<contact JSON>", ...]
-  window.addEventListener('message', function (e) {
-    if (submitted || !ghlFrame || e.source !== ghlFrame.contentWindow || e.origin !== ghlOrigin) return;
-    var d = e.data;
-    if (!Array.isArray(d) || d[0] !== 'set-sticky-contacts' || d[1] !== '_ud') return;
+    if (cur < LAST) { show(cur + 1, true); return; }
+
+    if (submitted) return;
     submitted = true;
-    var c = {};
-    try { c = (typeof d[2] === 'string' ? JSON.parse(d[2]) : d[2]) || {}; } catch (x) {}
-    var p = {
-      first_name: c.first_name || c.firstName || '',
-      last_name: c.last_name || c.lastName || '',
-      email: c.email || '',
-      phone: c.phone || '',
-      project_type: vals('project_type')[0] || '',
-      budget: vals('budget')[0] || ''
-    };
-    if (window.console) console.info('[Turfli LP] GHL form submitted');
+    nextBtn.disabled = true;
+    var p = payload(false);
+    sendLead(false);
     trackConversion(p);
     done(p);
   });
