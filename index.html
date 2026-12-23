@@ -176,7 +176,7 @@ h3.hd{font-size:clamp(22px,2.4vw,32px)}h3.hd .sc{font-size:clamp(28px,3vw,40px)}
  .hero{view-timeline-name:--hero}
  .recede{animation:recede linear both;animation-timeline:--hero;animation-range:contain 0% exit 40%;will-change:transform,opacity,filter}
  
- .hrail{animation:hslide linear both;animation-timeline:--hwrap;animation-range:contain 0% contain 100%}
+ html:not(.jsrail) .hrail{animation:hslide linear both;animation-timeline:--hwrap;animation-range:contain 0% contain 100%}
 }
 @supports not (animation-timeline:view()){
  .rv,.melt,.reveal,.widen,.capa{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -231,7 +231,7 @@ h3.hd{font-size:clamp(22px,2.4vw,32px)}h3.hd .sc{font-size:clamp(28px,3vw,40px)}
 .ghostt{position:absolute;top:50%;left:0;transform:translateY(-50%);white-space:nowrap;font-size:clamp(90px,17vw,250px);font-weight:900;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px var(--line2);text-stroke:1px var(--line2);opacity:.75;pointer-events:none;z-index:0}
 .hrail{display:flex;gap:28px;padding:0 44px;will-change:transform;position:relative;z-index:1}
 .hcard{flex:0 0 clamp(260px,26vw,520px)}
-.hcard .im{height:clamp(300px,42vh,440px);overflow:hidden;background:#ddd}
+.hcard{will-change:transform}.hcard .im{height:clamp(300px,42vh,440px);overflow:hidden;background:#ddd}.hcard .im img{will-change:transform;transform:scale(1.12)}.hcard figcaption{will-change:transform,opacity}.jsrail .hrail{will-change:transform}
 .hcard .im img{width:100%;height:100%;object-fit:cover}
 .hcard figcaption{padding-top:12px;font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .hhead{position:absolute;top:60px;left:44px;z-index:2}
@@ -469,6 +469,93 @@ h3.hd{font-size:clamp(22px,2.4vw,32px)}h3.hd .sc{font-size:clamp(28px,3vw,40px)}
     if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-11303366013/pL34CP7-8YIZEP3a7o0q'});}
     if(typeof fbq==='function'){fbq('track','Contact');}
   },true);
+})();
+</script>
+
+<script>
+/* Smooth pinned work gallery: eased rAF loop instead of 1:1 scroll tracking,
+   with velocity skew, per-card depth parallax and centre-weighted scale. */
+(function () {
+  var wrap = document.querySelector('.hwrap');
+  var rail = document.querySelector('.hrail');
+  if (!wrap || !rail) return;
+  if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if (!('requestAnimationFrame' in window)) return;
+
+  var cards = Array.prototype.slice.call(rail.querySelectorAll('.hcard'));
+  if (!cards.length) return;
+
+  document.documentElement.classList.add('jsrail');
+
+  var cur = 0, target = 0, started = false, raf = 0, idle = 0;
+  var EASE = 0.085;          // lower = smoother / more lag
+  var SKEW_MAX = 5;          // degrees at full tilt
+  var PARALLAX = 26;         // px the photo drifts inside its frame
+  var vw = window.innerWidth, vh = window.innerHeight;
+
+  function span() {
+    // distance the rail must travel so the last card finishes just inside the viewport
+    return Math.max(0, rail.scrollWidth - vw + 88);
+  }
+  function startX() { return vw * 0.26; }
+
+  function progress() {
+    var r = wrap.getBoundingClientRect();
+    var travel = wrap.offsetHeight - vh;
+    if (travel <= 0) return 0;
+    var p = -r.top / travel;
+    return p < 0 ? 0 : (p > 1 ? 1 : p);
+  }
+
+  // ease the raw scroll progress a touch so the ends settle instead of stopping dead
+  function soften(p) { return p * p * (3 - 2 * p); }
+
+  function measure() { vw = window.innerWidth; vh = window.innerHeight; }
+
+  function frame() {
+    var s = startX();
+    target = s + soften(progress()) * (-span() - s);
+
+    var d = target - cur;
+    cur += d * EASE;
+    if (Math.abs(d) < 0.08) { cur = target; idle++; } else { idle = 0; }
+
+    var skew = Math.max(-SKEW_MAX, Math.min(SKEW_MAX, d * 0.035));
+    rail.style.transform = 'translate3d(' + cur.toFixed(2) + 'px,0,0) skewX(' + skew.toFixed(2) + 'deg)';
+
+    var mid = vw / 2;
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i], b = c.getBoundingClientRect();
+      if (b.right < -300 || b.left > vw + 300) continue;
+      var off = ((b.left + b.width / 2) - mid) / vw;       // -1 .. 1 from centre
+      var a = off < 0 ? -off : off;
+      var img = c.firstElementChild && c.firstElementChild.firstElementChild;
+      if (img) img.style.transform = 'scale(1.12) translate3d(' + (off * -PARALLAX).toFixed(1) + 'px,0,0)';
+      var sc = 1 - Math.min(a, 1) * 0.045;
+      c.style.transform = 'scale(' + sc.toFixed(4) + ') skewX(' + (-skew).toFixed(2) + 'deg)';
+      var cap = c.lastElementChild;
+      if (cap) cap.style.opacity = (1 - Math.min(a, 1) * 0.55).toFixed(3);
+    }
+
+    // stop the loop once it has settled and the section is off screen
+    if (idle > 40 && !inView()) { raf = 0; started = false; return; }
+    raf = requestAnimationFrame(frame);
+  }
+
+  function inView() {
+    var r = wrap.getBoundingClientRect();
+    return r.bottom > -200 && r.top < vh + 200;
+  }
+  function kick() {
+    if (!started && inView()) { started = true; idle = 0; raf = requestAnimationFrame(frame); }
+  }
+
+  measure();
+  cur = startX();
+  addEventListener('scroll', kick, { passive: true });
+  addEventListener('resize', function () { measure(); kick(); }, { passive: true });
+  addEventListener('load', kick);
+  kick();
 })();
 </script>
 </body>
