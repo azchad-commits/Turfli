@@ -272,7 +272,7 @@ html.lenis.lenis-stopped{overflow:clip}
 #turfli-lp .done h3 em,#turfli-lp .direct h3 em{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:400;text-transform:none;color:var(--gold2)}
 #turfli-lp .done p,#turfli-lp .direct p{color:var(--muted)}
 #turfli-lp .cal{margin:8px -12px 0;min-height:720px}
-#turfli-lp .cal iframe{width:100%;min-height:720px;border:0;overflow:hidden;display:block}
+#turfli-lp .cal iframe{width:100%;min-height:760px;border:0;display:block}
 #turfli-lp .cal-missing{border:1px dashed #c9c3b6;padding:28px;text-align:center;color:var(--muted);font-size:15px;margin-top:8px}
 
 /* footer */
@@ -1038,20 +1038,32 @@ html.lenis.lenis-stopped{overflow:clip}
       url = url.toString();
     } catch (e) { url = CONFIG.calendarUrl; }
     var calId = (CONFIG.calendarUrl.split('?')[0].split('/').filter(Boolean).pop() || 'turfli') + '_' + Date.now();
-    var ifr = document.createElement('iframe');
-    ifr.src = url;
-    ifr.id = calId;
-    ifr.title = 'Book your Turfli design consultation';
-    ifr.setAttribute('scrolling', 'no');
-    ifr.setAttribute('allow', 'payment');
-    box.innerHTML = '';
-    box.appendChild(ifr);
-    // GHL embed helper (auto-resizes the calendar iframe)
+
+    // Load GHL's resize helper FIRST, so its listener is ready before the
+    // iframe reports its height. Appending it afterwards is a race: if the
+    // frame loads first the resize never fires and the slot list is clipped.
     var src = new URL(CONFIG.calendarUrl).origin + '/js/form_embed.js';
-    if (!document.querySelector('script[src="' + src + '"]')) {
-      var s = document.createElement('script');
-      s.src = src; s.async = true;
-      document.body.appendChild(s);
+    function addFrame() {
+      var ifr = document.createElement('iframe');
+      ifr.src = url;
+      ifr.id = calId;
+      ifr.title = 'Book your Turfli design consultation';
+      // scrolling is left on: if the helper fails, the visitor can still
+      // reach every time slot instead of the list being cut off.
+      ifr.setAttribute('scrolling', 'auto');
+      ifr.setAttribute('allow', 'payment');
+      box.innerHTML = '';
+      box.appendChild(ifr);
+    }
+    if (document.querySelector('script[src="' + src + '"]')) {
+      addFrame();
+    } else {
+      var sc = document.createElement('script');
+      sc.src = src;
+      sc.onload = addFrame;
+      sc.onerror = addFrame;   // still show the calendar if the helper is blocked
+      document.body.appendChild(sc);
+      setTimeout(function () { if (!box.querySelector('iframe')) addFrame(); }, 2500);
     }
   }
 
