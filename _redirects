@@ -39,3 +39,7 @@
 /testimonials/                                         /#reviews                                 301
 /faq                                                   /#faq                                     301
 /faq/                                                  /#faq                                     301
+
+# Duplicate Queen Creek page -> canonical location URL
+/queen-creek/*  /locations/queen-creek/:splat  301!
+/queen-creek  /locations/queen-creek/  301!
