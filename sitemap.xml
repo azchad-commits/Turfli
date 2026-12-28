@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <!-- Homepage -->
   <url>
@@ -7,75 +8,879 @@
     <lastmod>2026-05-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-patio.webp</image:loc>
+      <image:title>Scottsdale backyard with pool, turf and paver patio by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_13.jpg</image:loc>
+      <image:title>3D-designed backyard remodel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers%20(4).jpeg</image:loc>
+      <image:title>Paver patio and pool deck</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Luxury turf lawn and putting green</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/lopesio-outdoor-kitchen.webp</image:loc>
+      <image:title>Custom outdoor kitchen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/DSC08771.jpg</image:loc>
+      <image:title>Pergola and shade structure</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/1_5.jpeg</image:loc>
+      <image:title>Fire feature and desert landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/lopesio/L3.webp</image:loc>
+      <image:title>Turfli outdoor living space</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-courtyard.webp</image:loc>
+      <image:title>Pool courtyard with paver walkways</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/Turfli_Full%20(20%20of%2045).jpg</image:loc>
+      <image:title>Backyard putting green</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/sunset-cabana-bar.jpg</image:loc>
+      <image:title>Cabana bar at sunset</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-entertaining.webp</image:loc>
+      <image:title>Poolside entertaining area</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/7653A82B-979B-4221-92B4-771359815174_1_105_c.jpeg</image:loc>
+      <image:title>Pergola over outdoor living area</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/lopesio/L2.webp</image:loc>
+      <image:title>Completed outdoor living project</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/founders/curtis-frank.jpg</image:loc>
+      <image:title>C. Mario Frank, co-founder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/founders/karl-baum.jpg</image:loc>
+      <image:title>Karl Baum, co-founder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/lopesio/L2.webp</image:loc>
+      <image:title>Completed Turfli project</image:title>
+    </image:image>
   </url>
 
   <!-- Core company pages -->
-  <url><loc>https://turfli.com/about-turfli-scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/portfolio/</loc><lastmod>2026-05-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/contact/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://turfli.com/about-turfli-scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-black.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Turfli outdoor living project Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/founders/curtis-frank.jpg</image:loc>
+      <image:title>Curtis Frank, Co-Founder Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/founders/karl-baum.jpg</image:loc>
+      <image:title>Karl Baum, Co-Founder Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/portfolio/</loc><lastmod>2026-05-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/Turfli_Full (16 of 45).jpg</image:loc>
+      <image:title>Scottsdale turf backyard transformation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/0F180424-EA7E-4DEE-8947-EB4C58A1DF01_1_105_c.jpeg</image:loc>
+      <image:title>Paradise Valley pool deck travertine</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/1_15.jpg</image:loc>
+      <image:title>Scottsdale outdoor kitchen design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/BWD02394-1143x1536.jpg</image:loc>
+      <image:title>Pet turf Phoenix dog yard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/IMG_1714.jpeg</image:loc>
+      <image:title>Scottsdale putting green installation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_13.jpg</image:loc>
+      <image:title>Desert landscape design Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (1).jpeg</image:loc>
+      <image:title>Scottsdale porcelain paver patio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/IMG_8109.JPG</image:loc>
+      <image:title>Scottsdale landscape lighting project</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Scottsdale artificial turf luxury backyard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/Turfli_Full (22 of 45).jpg</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_10 - Photo.jpg</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (5).jpeg</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/IMG_7817.JPG</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/DSC02370.jpg</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/IMG_4055.jpeg</image:loc>
+      <image:title>Turfli Instagram</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/contact/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
 
   <!-- Service pages -->
-  <url><loc>https://turfli.com/services/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/backyard-remodels/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/artificial-turf-installation/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/pavers-patios/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/outdoor-kitchens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/services/putting-greens/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/services/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/services/pergolas-shade-structures/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/services/landscape-lighting/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/services/fire-pits-grills/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/services/desert-landscaping/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/services/3d-landscape-renderings/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://turfli.com/services/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Complete outdoor living project by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/aerial-pool-sport-court-putting-green.jpg</image:loc>
+      <image:title>Aerial view of a backyard with a blue sport court, pool, and putting green</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury landscape design in Scottsdale AZ by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/backyard-remodels/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/aerial-pool-sport-court-putting-green.jpg</image:loc>
+      <image:title>Luxury backyard remodel completed by Turfli in Scottsdale AZ</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/artificial-turf-installation/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Premium artificial turf installed in Scottsdale AZ backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/pavers-patios/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-black.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/paver-patio-fire-pit-putting-green.jpeg</image:loc>
+      <image:title>Paver patio with fire pit and putting green in Scottsdale AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (2).jpeg</image:loc>
+      <image:title>Travertine pavers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (4).jpeg</image:loc>
+      <image:title>Concrete pavers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (5).jpeg</image:loc>
+      <image:title>Natural stone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/0F180424-EA7E-4DEE-8947-EB4C58A1DF01_1_105_c.jpeg</image:loc>
+      <image:title>Porcelain pavers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/outdoor-kitchens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-black.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/1_15.jpg</image:loc>
+      <image:title>Custom Turfli outdoor kitchen with built-in BBQ island and covered entertaining area</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/IMG_7817.JPG</image:loc>
+      <image:title>Luxury outdoor kitchen built by Turfli in Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/putting-greens/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/Turfli_Full (18 of 45).jpg</image:loc>
+      <image:title>Custom backyard putting green installed in Scottsdale AZ by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/fann-353-1536x1024.jpg</image:loc>
+      <image:title>Pet-safe artificial turf installation in Scottsdale AZ</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/pergolas-shade-structures/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/sunset-cabana-bar.jpg</image:loc>
+      <image:title>Custom pergola installation in Scottsdale AZ backyard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/7653A82B-979B-4221-92B4-771359815174_1_105_c.jpeg</image:loc>
+      <image:title>Alumawood pergola</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/DSC08771.jpg</image:loc>
+      <image:title>Steel shade structure</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/E655D088-8B08-49FE-8204-4B72F7E41CF4.jpeg</image:loc>
+      <image:title>Natural wood pergola</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/landscape-lighting/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_15.jpg</image:loc>
+      <image:title>Landscape lighting design in Scottsdale AZ backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/fire-pits-grills/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/1_3.jpeg</image:loc>
+      <image:title>Custom gas fire pit on travertine patio in Scottsdale AZ — Turfli project</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/1_5.jpeg</image:loc>
+      <image:title>Gas fire pit integrated into luxury Scottsdale backyard by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/desert-landscaping/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_10 - Photo.jpg</image:loc>
+      <image:title>Luxury desert landscaping design in Scottsdale AZ — Turfli project</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_12.jpg</image:loc>
+      <image:title>Custom desert landscape design and installation by Turfli in Scottsdale</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/services/3d-landscape-renderings/</loc><lastmod>2026-05-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_1.jpg</image:loc>
+      <image:title>3D landscape rendering showing complete Scottsdale backyard design by Turfli</image:title>
+    </image:image>
+  </url>
 
   <!-- Location pages -->
-  <url><loc>https://turfli.com/locations/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/paradise-valley/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/locations/cave-creek/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/fountain-hills/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://turfli.com/locations/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/Turfli_Full (20 of 45).jpg</image:loc>
+      <image:title>Turfli outdoor living project in the Phoenix metro</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/paradise-valley/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury backyard in Paradise Valley AZ built by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/full-remodel-exterior-dusk.jpeg</image:loc>
+      <image:title>Custom outdoor living space inspiration for a Phoenix, Arizona home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-patio.webp</image:loc>
+      <image:title>Luxury backyard landscaping and patio inspiration for Phoenix, Arizona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/full-remodel-turf-patio.jpeg</image:loc>
+      <image:title>Modern paver patio and outdoor seating area</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/3d-rendering-pool-pergola.jpg</image:loc>
+      <image:title>Artificial turf and desert-friendly backyard landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Outdoor kitchen and shaded entertaining space</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/full-remodel-fire-pit-cabana.jpeg</image:loc>
+      <image:title>Custom putting green in a residential backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/cave-creek/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/7653A82B-979B-4221-92B4-771359815174_1_105_c.jpeg</image:loc>
+      <image:title>Luxury estate outdoor living in Cave Creek Arizona by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/DSC02370.jpg</image:loc>
+      <image:title>Cave Creek estate property outdoor design</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/fountain-hills/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/DSC08771.jpg</image:loc>
+      <image:title>Outdoor living with mountain views in Fountain Hills Arizona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (5).jpeg</image:loc>
+      <image:title>Fountain Hills patio with mountain views</image:title>
+    </image:image>
+  </url>
   <url><loc>https://turfli.com/locations/chandler/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://turfli.com/locations/gilbert/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/tempe/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://turfli.com/locations/tempe/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-patio.webp</image:loc>
+      <image:title>Custom outdoor living space inspiration for a Tempe, Arizona home</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/full-remodel-turf-yard.jpeg</image:loc>
+      <image:title>Luxury backyard landscaping and patio inspiration for Tempe, Arizona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/3d-rendering-pool-pergola.jpg</image:loc>
+      <image:title>Modern paver patio and outdoor seating area</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/full-remodel-fire-pit-cabana.jpeg</image:loc>
+      <image:title>Artificial turf and desert-friendly backyard landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Outdoor kitchen and shaded entertaining space</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/lopesio-project-pool-courtyard.webp</image:loc>
+      <image:title>Custom putting green in a residential backyard</image:title>
+    </image:image>
+  </url>
   <url><loc>https://turfli.com/locations/queen-creek/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://turfli.com/locations/mesa/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/carefree/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/arcadia/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/peoria/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://turfli.com/locations/carefree/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/E655D088-8B08-49FE-8204-4B72F7E41CF4.jpeg</image:loc>
+      <image:title>Luxury desert estate outdoor living in Carefree Arizona by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/IMG_8109.JPG</image:loc>
+      <image:title>Carefree estate outdoor design</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/arcadia/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury outdoor living in Arcadia Phoenix Arizona by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/Turfli_Full (22 of 45).jpg</image:loc>
+      <image:title>Arcadia Phoenix luxury backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/peoria/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_12.jpg</image:loc>
+      <image:title>Outdoor living in Peoria Arizona by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (2).jpeg</image:loc>
+      <image:title>Peoria Arizona backyard with turf and pavers</image:title>
+    </image:image>
+  </url>
 
   <!-- Luxury neighborhood pages -->
-  <url><loc>https://turfli.com/neighborhoods/silverleaf/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/dc-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/desert-mountain/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/troon-north/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/gainey-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/mccormick-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/arcadia/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/neighborhoods/biltmore/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://turfli.com/neighborhoods/silverleaf/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury outdoor living in Silverleaf Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/outdoor-kitchen-patterned-tile-patio.jpg</image:loc>
+      <image:title>Outdoor kitchen and patterned tile patio by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/dc-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/Copy of 1_5.jpeg</image:loc>
+      <image:title>Luxury outdoor living in DC Ranch Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/5C515378-CEF4-4C20-AF60-10674EC1ED6C_1_105_c.jpeg</image:loc>
+      <image:title>DC Ranch Scottsdale luxury backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/desert-mountain/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/IMG-20241001-WA0021.jpeg</image:loc>
+      <image:title>Luxury outdoor living at Desert Mountain Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/2_5 - Photo.jpg</image:loc>
+      <image:title>Desert Mountain estate backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/troon-north/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/DSC02353.jpg</image:loc>
+      <image:title>Luxury outdoor living in Troon North Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/1_3.jpeg</image:loc>
+      <image:title>Troon North luxury backyard outdoor living</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/gainey-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/1_5.jpeg</image:loc>
+      <image:title>Luxury outdoor living in Gainey Ranch Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/1E5BCFA7-6709-40BE-B808-2AFBEDC81743.jpeg</image:loc>
+      <image:title>Gainey Ranch Scottsdale luxury backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/mccormick-ranch/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Outdoor living in McCormick Ranch Scottsdale by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/Copy of IMG_7817.JPG</image:loc>
+      <image:title>McCormick Ranch backyard outdoor living</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/arcadia/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury outdoor living in Arcadia Phoenix neighborhood by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/Copy of IMG_7824.JPG</image:loc>
+      <image:title>Arcadia Phoenix luxury backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/neighborhoods/biltmore/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fire-pits-grills/Copy of 4_11 - Photo.jpg</image:loc>
+      <image:title>Luxury outdoor living in Biltmore Phoenix by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/7E0F66FF-91F4-4094-922C-0A99869F9532_1_105_c.jpeg</image:loc>
+      <image:title>Biltmore Phoenix luxury outdoor living</image:title>
+    </image:image>
+  </url>
 
   <!-- High-value service+location combos -->
-  <url><loc>https://turfli.com/locations/scottsdale/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/artificial-turf-installation/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/pavers-patios/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/outdoor-kitchens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/landscape-lighting/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/locations/paradise-valley/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://turfli.com/locations/paradise-valley/putting-greens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/locations/phoenix/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/locations/scottsdale/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://turfli.com/locations/scottsdale/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Landscape design Scottsdale AZ by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/artificial-turf-installation/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Artificial turf backyard with putting green and pool installed by Turfli in Scottsdale, AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/BWD02394-1143x1536.jpg</image:loc>
+      <image:title>Premium artificial turf lawn in Scottsdale</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/pavers-patios/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (1).jpeg</image:loc>
+      <image:title>Travertine patio installation Scottsdale AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (2).jpeg</image:loc>
+      <image:title>Travertine pavers Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (4).jpeg</image:loc>
+      <image:title>Concrete pavers Scottsdale patio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (5).jpeg</image:loc>
+      <image:title>Flagstone patio Arizona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/0F180424-EA7E-4DEE-8947-EB4C58A1DF01_1_105_c.jpeg</image:loc>
+      <image:title>Porcelain pavers outdoor Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (1).jpeg</image:loc>
+      <image:title>Brick pavers driveway Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pavers-patios/Pavers (2).jpeg</image:loc>
+      <image:title>Stamped concrete patio Scottsdale</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/outdoor-kitchens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/outdoor-kitchens/1_15.jpg</image:loc>
+      <image:title>Outdoor kitchen Scottsdale AZ built by Turfli</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/landscape-lighting/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_1.jpg</image:loc>
+      <image:title>Landscape lighting design Scottsdale AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/pergolas/DSC08771.jpg</image:loc>
+      <image:title>Smart landscape lighting controls Scottsdale</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/paradise-valley/landscape-design/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Luxury landscape design Paradise Valley AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_10 - Photo.jpg</image:loc>
+      <image:title>Master landscape plan Paradise Valley</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_12.jpg</image:loc>
+      <image:title>Desert courtyard design PV</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_13.jpg</image:loc>
+      <image:title>Resort pool landscape design Paradise Valley</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_15.jpg</image:loc>
+      <image:title>Native desert landscape planting PV</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_1.jpg</image:loc>
+      <image:title>Water feature fountain Paradise Valley estate</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_8.jpg</image:loc>
+      <image:title>Landscape lighting PV estate</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/paradise-valley/putting-greens/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/Turfli_Full (18 of 45).jpg</image:loc>
+      <image:title>Custom putting green Paradise Valley AZ by Turfli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/putting-greens/IMG_1019.jpeg</image:loc>
+      <image:title>Paradise Valley estate putting green</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/phoenix/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/1CB6F30C-CACD-417B-A596-6C306480450D_1_105_c.jpeg</image:loc>
+      <image:title>Happy dog on pet turf Phoenix AZ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/BWD02394-1143x1536.jpg</image:loc>
+      <image:title>Pet turf installation Phoenix Arizona backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/locations/scottsdale/pet-turf/</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/5C515378-CEF4-4C20-AF60-10674EC1ED6C_1_105_c.jpeg</image:loc>
+      <image:title>Happy dog on pet turf in Scottsdale AZ backyard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/7E0F66FF-91F4-4094-922C-0A99869F9532_1_105_c.jpeg</image:loc>
+      <image:title>Pet turf installation in a Scottsdale Arizona backyard</image:title>
+    </image:image>
+  </url>
 
   <!-- Blog / content -->
-  <url><loc>https://turfli.com/blog/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://turfli.com/blog/backyard-remodel-cost-scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/blog/artificial-turf-cost-phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://turfli.com/blog/artificial-turf-vs-natural-grass-arizona/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://turfli.com/blog/best-turf-for-dogs-phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://turfli.com/blog/how-long-does-artificial-turf-last-arizona/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://turfli.com/blog/scottsdale-landscape-design-guide/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://turfli.com/blog/</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/backyard-remodel-cost-scottsdale/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_1.jpg</image:loc>
+      <image:title>Scottsdale backyard remodel before and after</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/artificial-turf-cost-phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/backyard-turf-pool-putting-green.jpg</image:loc>
+      <image:title>Artificial turf backyard with putting green and pool in the Phoenix area</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/artificial-turf-vs-natural-grass-arizona/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/5C515378-CEF4-4C20-AF60-10674EC1ED6C_1_105_c.jpeg</image:loc>
+      <image:title>Artificial turf vs natural grass Arizona comparison</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/best-turf-for-dogs-phoenix/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/1E5BCFA7-6709-40BE-B808-2AFBEDC81743.jpeg</image:loc>
+      <image:title>Dog on artificial turf in Phoenix Arizona backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/how-long-does-artificial-turf-last-arizona/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/artificial-turf/Turfli_Full (16 of 45).jpg</image:loc>
+      <image:title>Artificial turf in Arizona backyard</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://turfli.com/blog/scottsdale-landscape-design-guide/</loc><lastmod>2026-05-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/fann-344-scaled-e1748393192373-2048x1334.jpg</image:loc>
+      <image:title>Scottsdale luxury landscape design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_10 - Photo.jpg</image:loc>
+      <image:title>Desert modern landscape Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_12.jpg</image:loc>
+      <image:title>Resort style landscape Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/1_15.jpg</image:loc>
+      <image:title>Sonoran native landscape Scottsdale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turfli.com/images/backyard-remodels/2_1.jpg</image:loc>
+      <image:title>Mediterranean landscape Scottsdale</image:title>
+    </image:image>
+  </url>
 
   <!-- Privacy / legal -->
-  <url><loc>https://turfli.com/privacy/</loc><lastmod>2026-05-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://turfli.com/privacy/</loc><lastmod>2026-05-26</lastmod><changefreq>yearly</changefreq><priority>0.3</priority>
+    <image:image>
+      <image:loc>https://turfli.com/assets/turfli-design-build-white.png</image:loc>
+      <image:title>Turfli Design Build</image:title>
+    </image:image>
+  </url>
 
 </urlset>
