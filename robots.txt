@@ -1,8 +1,38 @@
 User-agent: *
 Allow: /
 
-# Block Google Ads landing pages from indexing (set noindex in HTML too)
-Disallow: /lp-
-Disallow: /lp/
+# Google Ads landing pages (/lp-*) are kept out of organic search by a
+# "noindex" meta tag in each page, NOT by a Disallow rule here.
+#
+# This is deliberate. A Disallow stops a crawler fetching the page at all,
+# so it never reads the noindex — and Google can still index a disallowed
+# URL it finds linked elsewhere, showing it with no description. Allowing
+# the crawl is what makes the noindex effective.
+#
+# These pages are also excluded from sitemap.xml.
+
+# Ad crawlers must be able to fetch landing pages to assess landing page
+# experience and ad quality. Stated explicitly so a future edit to the
+# wildcard rules above cannot accidentally break the ad campaigns.
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+User-agent: AdsBot-Google-Mobile-Apps
+Allow: /
+
+# OpenAI's ChatGPT Search crawler. Separate from GPTBot (model training),
+# which is left untouched so the owner's training-data preference is unchanged.
+User-agent: OAI-SearchBot
+Allow: /
+
+# Other AI answer engines that surface businesses in response to questions.
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
 
 Sitemap: https://turfli.com/sitemap.xml
