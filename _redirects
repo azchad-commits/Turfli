@@ -43,3 +43,42 @@
 # Duplicate Queen Creek page -> canonical location URL
 /queen-creek/*  /locations/queen-creek/:splat  301!
 /queen-creek  /locations/queen-creek/  301!
+
+# --- Legacy URLs from the previous site that now 404 ---
+# NOTE: /commercial-turf/ points at /services/ rather than the turf page,
+# which contains no commercial content (soft-404 risk). Repoint it once
+# the business confirms whether commercial work is offered.
+# Verified 2026-12-28: each of these returned the 404 page on production,
+# and /phoenix-turf/ is still present in Google's index. 301 so the old
+# links and any residual ranking signal reach the current page.
+
+/phoenix-turf                                        /locations/phoenix/                                  301
+/phoenix-turf/                                       /locations/phoenix/                                  301
+/scottsdale-turf                                     /locations/scottsdale/artificial-turf-installation/  301
+/scottsdale-turf/                                    /locations/scottsdale/artificial-turf-installation/  301
+/paradise-valley-turf                                /locations/paradise-valley/                          301
+/paradise-valley-turf/                               /locations/paradise-valley/                          301
+/putting-greens                                      /services/putting-greens/                            301
+/putting-greens/                                     /services/putting-greens/                            301
+/pet-turf                                            /services/pet-turf/                                  301
+/pet-turf/                                           /services/pet-turf/                                  301
+/artificial-grass                                    /services/artificial-turf-installation/              301
+/artificial-grass/                                   /services/artificial-turf-installation/              301
+/turf-installation                                   /services/artificial-turf-installation/              301
+/turf-installation/                                  /services/artificial-turf-installation/              301
+/residential-turf                                    /services/artificial-turf-installation/              301
+/residential-turf/                                   /services/artificial-turf-installation/              301
+/commercial-turf                                     /services/                                           301
+/commercial-turf/                                    /services/                                           301
+/hardscaping                                         /services/pavers-patios/                             301
+/hardscaping/                                        /services/pavers-patios/                             301
+/pavers                                              /services/pavers-patios/                             301
+/pavers/                                             /services/pavers-patios/                             301
+/outdoor-kitchens                                    /services/outdoor-kitchens/                          301
+/outdoor-kitchens/                                   /services/outdoor-kitchens/                          301
+/landscaping                                         /services/landscape-design/                          301
+/landscaping/                                        /services/landscape-design/                          301
+/services-2                                          /services/                                           301
+/services-2/                                         /services/                                           301
+/our-work                                            /portfolio/                                          301
+/our-work/                                           /portfolio/                                          301
