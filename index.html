@@ -187,6 +187,14 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 .nav .tel{font-size:15.6px;font-weight:500}
 .nav .pill{padding:11px 20px;font-size:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .nav .pill:hover{background:#fff;color:var(--ink)}
+/* TURFLI-HEADER-LARGER — scoped to desktop so 701-1000px keeps current sizing */
+@media(min-width:1001px){
+.nav .wrap{height:108px;padding:0 40px;gap:18px}
+.nav img{height:74px}
+.nav .mid{gap:22px;font-size:14px;letter-spacing:.10em}
+.nav .pill{padding:13px 20px;font-size:13.5px;letter-spacing:.08em}
+.nav .pill--call{font-size:15px;padding:13px 22px;letter-spacing:.04em}
+}
 /* TURFLI-NAV-BUTTONS */
 .nav .pill--call{background:#fff;color:var(--ink);border-color:#fff;font-size:12.6px;font-weight:700;letter-spacing:.10em;padding:11px 20px}
 .nav .pill--call:hover{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
@@ -207,8 +215,8 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 .hero h1.hd{color:#fff;margin-top:26px}
 .hero .lede{max-width:620px;margin:26px auto 0;color:#0a0a0a;font-size:19.2px;font-weight:400;background:rgba(255,255,255,.9);padding:18px 26px;border-radius:12px;backdrop-filter:blur(2px)}
 .hero .lede .l2{display:block}
-.hero .srv{display:block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:#0a0a0a;font-weight:600;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 9px rgba(255,255,255,.95),0 0 20px rgba(255,255,255,.8)}
-.hero .corner{position:absolute;bottom:150px;z-index:3;font-size:10.8px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#0a0a0a;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 9px rgba(255,255,255,.95),0 0 20px rgba(255,255,255,.8);line-height:1.7}
+.hero .srv{display:inline-block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:#0a0a0a;font-weight:600;background:rgba(255,255,255,.88);padding:7px 16px;border-radius:9px;backdrop-filter:blur(2px)}
+.hero .corner{position:absolute;bottom:150px;z-index:3;font-size:10.8px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#0a0a0a;background:rgba(255,255,255,.88);padding:8px 14px;border-radius:9px;backdrop-filter:blur(2px);line-height:1.7}
 .hero .corner.l{left:44px}.hero .corner.r{right:44px;text-align:right}
 @media(min-width:701px){.hero .lede .l2{white-space:nowrap}}
 
