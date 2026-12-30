@@ -206,9 +206,11 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
 .hero .cap{color:rgba(255,255,255,.8)}
 .hero h1.hd{color:#fff;margin-top:26px}
 .hero .lede{max-width:620px;margin:26px auto 0;color:#0a0a0a;font-size:19.2px;font-weight:400;background:rgba(255,255,255,.9);padding:18px 26px;border-radius:12px;backdrop-filter:blur(2px)}
-.hero .srv{display:block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 10px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.7)}
-.hero .corner{position:absolute;bottom:150px;z-index:3;font-size:10.8px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 10px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.7);line-height:1.7}
+.hero .lede .l2{display:block}
+.hero .srv{display:block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:#0a0a0a;font-weight:600;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 9px rgba(255,255,255,.95),0 0 20px rgba(255,255,255,.8)}
+.hero .corner{position:absolute;bottom:150px;z-index:3;font-size:10.8px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#0a0a0a;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 9px rgba(255,255,255,.95),0 0 20px rgba(255,255,255,.8);line-height:1.7}
 .hero .corner.l{left:44px}.hero .corner.r{right:44px;text-align:right}
+@media(min-width:701px){.hero .lede .l2{white-space:nowrap}}
 
 
 /* script break */
@@ -313,7 +315,7 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
   <div class="mid recede">
     <span class="cap capa">What we build</span>
     <h1 class="hd hd--c melt">Your backyard,<span class="sc">designed first</span></h1>
-    <p class="lede rv">Complete outdoor living, designed first and built right. One contractor. One warranty. No surprises.</p>
+    <p class="lede rv">Complete outdoor living, designed first and built right.<span class="l2">One contractor. One warranty. No surprises.</span></p>
     <span class="srv cap rv">Serving Scottsdale &middot; Paradise Valley &middot; Arcadia &middot; Phoenix Metro</span>
   </div>
   <div class="corner l">Outdoor design<br>+ build</div>
