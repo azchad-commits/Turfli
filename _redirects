@@ -45,6 +45,9 @@
 /queen-creek  /locations/queen-creek/  301!
 
 # --- Legacy URLs from the previous site that now 404 ---
+# NOTE: /commercial-turf/ points at /services/ rather than the turf page,
+# which contains no commercial content (soft-404 risk). Repoint it once
+# the business confirms whether commercial work is offered.
 # Verified 2026-12-28: each of these returned the 404 page on production,
 # and /phoenix-turf/ is still present in Google's index. 301 so the old
 # links and any residual ranking signal reach the current page.
@@ -65,8 +68,8 @@
 /turf-installation/                                  /services/artificial-turf-installation/              301
 /residential-turf                                    /services/artificial-turf-installation/              301
 /residential-turf/                                   /services/artificial-turf-installation/              301
-/commercial-turf                                     /services/artificial-turf-installation/              301
-/commercial-turf/                                    /services/artificial-turf-installation/              301
+/commercial-turf                                     /services/                                           301
+/commercial-turf/                                    /services/                                           301
 /hardscaping                                         /services/pavers-patios/                             301
 /hardscaping/                                        /services/pavers-patios/                             301
 /pavers                                              /services/pavers-patios/                             301
