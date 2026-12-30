@@ -64,7 +64,7 @@ src="https://www.facebook.com/tr?id=713392327729546&ev=PageView&noscript=1"
 html.lenis,html.lenis body{height:auto}
 html.lenis.lenis-smooth{scroll-behavior:auto!important}
 html.lenis.lenis-stopped{overflow:clip}
-#turfli-lp{--ink:#14120f;--ink2:#1d1b18;--paper:#efede7;--paper2:#e5e2da;--white:#fff;--gold:#cfae72;--gold2:#b8955a;--green:#294b37;--muted:#77726a;--line:rgba(255,255,255,.14);
+#turfli-lp{--ink:#14120f;--tcta:#e8781f;--tcta2:#cc660f;--ink2:#1d1b18;--paper:#efede7;--paper2:#e5e2da;--white:#fff;--gold:#cfae72;--gold2:#b8955a;--green:#294b37;--muted:#77726a;--line:rgba(255,255,255,.14);
   font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-size:20.4px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
 #turfli-lp *,#turfli-lp *::before,#turfli-lp *::after{box-sizing:border-box}
 #turfli-lp img{display:block;max-width:100%}
@@ -88,6 +88,16 @@ html.lenis.lenis-stopped{overflow:clip}
 #turfli-lp .btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 #turfli-lp .btn--ghost:hover{background:#fff;color:var(--ink)}
 #turfli-lp .btn--ink{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* TURFLI-NAV-BUTTONS */
+#turfli-lp .btn--call{background:#fff;color:var(--ink);border-color:#fff;padding:13px 22px;font-size:13px;letter-spacing:.10em}
+#turfli-lp .btn--call:hover{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+#turfli-lp .btn--cta{position:relative;overflow:hidden;isolation:isolate;color:#fff;border-color:transparent;background:linear-gradient(100deg,var(--tcta2) 0%,#ffa23d 20%,var(--tcta) 40%,#ffb55c 60%,var(--tcta) 80%,var(--tcta2) 100%);background-size:300% 100%;animation:tfWave 4.5s linear infinite,tfGlow 2.8s ease-in-out infinite}
+#turfli-lp .btn--cta:hover{animation-play-state:paused;filter:brightness(1.12);color:#fff}
+#turfli-lp .btn--cta>span,#turfli-lp .btn--call>span{position:relative;z-index:2}
+#turfli-lp .btn--cta::after{content:"";position:absolute;top:-60%;left:-75%;width:38%;height:220%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-18deg);animation:tfShine 2.6s ease-in-out infinite;pointer-events:none;z-index:1}
+@keyframes tfShine{0%{left:-75%}55%{left:135%}100%{left:135%}}
+@keyframes tfWave{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+@keyframes tfGlow{0%,100%{box-shadow:0 0 0 0 rgba(232,120,31,.5),0 0 16px rgba(232,120,31,.4)}50%{box-shadow:0 0 0 8px rgba(232,120,31,0),0 0 30px rgba(232,120,31,.75)}}
 #turfli-lp .btn--ink:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 #turfli-lp .arrow{font-size:19.2px;letter-spacing:0}
 #turfli-lp a:focus-visible,#turfli-lp button:focus-visible,#turfli-lp input:focus-visible,#turfli-lp textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -368,8 +378,8 @@ html.lenis.lenis-stopped{overflow:clip}
         <a href="#tlp-process">Process</a>
       </nav>
       <div class="right">
-        <a class="tel" href="tel:+14804050725">(480) 405-0725</a>
-        <a class="btn" href="#turfli-consultation">Request consultation <span class="arrow">&rarr;</span></a>
+        <a class="btn btn--call tel" href="tel:+14804050725"><span>Call us: (480) 405-0725</span></a>
+        <a class="btn btn--cta" href="#turfli-consultation"><span>Request consultation <span class="arrow">&rarr;</span></span></a>
       </div>
     </div>
   </header>

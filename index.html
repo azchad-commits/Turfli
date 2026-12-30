@@ -121,7 +121,7 @@ fbq('init', '713392327729546'); fbq('track', 'PageView');
 <body>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#0a0a0a;--ink2:#141414;--body:#3a3a3a;--muted:#8e8e8e;--ivory:#f7f7f5;--line:#e6e6e6;--line2:#bdbdbd;
+:root{--ink:#0a0a0a;--cta:#e8781f;--cta2:#cc660f;--ink2:#141414;--body:#3a3a3a;--muted:#8e8e8e;--ivory:#f7f7f5;--line:#e6e6e6;--line2:#bdbdbd;
 --f:'Montserrat',-apple-system,Helvetica,Arial,sans-serif;--s:'Mrs Saint Delafield',cursive}
 html{scroll-behavior:smooth}
 body{font-family:var(--f);font-weight:300;font-size:19.2px;line-height:1.7;color:var(--body);background:var(--ivory);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -187,6 +187,16 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
 .nav .tel{font-size:15.6px;font-weight:500}
 .nav .pill{padding:11px 20px;font-size:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .nav .pill:hover{background:#fff;color:var(--ink)}
+/* TURFLI-NAV-BUTTONS */
+.nav .pill--call{background:#fff;color:var(--ink);border-color:#fff;font-size:12.6px;font-weight:700;letter-spacing:.10em;padding:11px 20px}
+.nav .pill--call:hover{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.nav .pill--cta{position:relative;overflow:hidden;isolation:isolate;color:#fff;font-weight:700;border-color:transparent;background:linear-gradient(100deg,var(--cta2) 0%,#ffa23d 20%,var(--cta) 40%,#ffb55c 60%,var(--cta) 80%,var(--cta2) 100%);background-size:300% 100%;animation:tfWave 4.5s linear infinite,tfGlow 2.8s ease-in-out infinite}
+.nav .pill--cta:hover{animation-play-state:paused;filter:brightness(1.12);color:#fff}
+.nav .pill--cta>span,.nav .pill--call>span{position:relative;z-index:2}
+.nav .pill--cta::after{content:"";position:absolute;top:-60%;left:-75%;width:38%;height:220%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-18deg);animation:tfShine 2.6s ease-in-out infinite;pointer-events:none;z-index:1}
+@keyframes tfShine{0%{left:-75%}55%{left:135%}100%{left:135%}}
+@keyframes tfWave{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+@keyframes tfGlow{0%,100%{box-shadow:0 0 0 0 rgba(232,120,31,.5),0 0 16px rgba(232,120,31,.4)}50%{box-shadow:0 0 0 8px rgba(232,120,31,0),0 0 30px rgba(232,120,31,.75)}}
 /* hero */
 .hero{position:relative;min-height:92vh;overflow:hidden;background:var(--ink)}
 .hero .bg{position:absolute;inset:0}
@@ -195,8 +205,8 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
 .hero .mid{position:relative;z-index:3;text-align:center;padding:150px 44px 0;color:#fff;max-width:1000px;margin:0 auto}
 .hero .cap{color:rgba(255,255,255,.8)}
 .hero h1.hd{color:#fff;margin-top:26px}
-.hero .lede{max-width:560px;margin:26px auto 0;color:rgba(255,255,255,.86);font-size:19.2px}
-.hero .srv{display:block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:rgba(255,255,255,.72)}
+.hero .lede{max-width:620px;margin:26px auto 0;color:#0a0a0a;font-size:19.2px;font-weight:400;background:rgba(255,255,255,.9);padding:18px 26px;border-radius:12px;backdrop-filter:blur(2px)}
+.hero .srv{display:block;margin-top:26px;font-size:11.4px;letter-spacing:.26em;color:rgba(255,255,255,.92);text-shadow:0 2px 14px rgba(0,0,0,.8)}
 .hero .corner{position:absolute;bottom:34px;z-index:3;font-size:10.8px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.62);line-height:1.7}
 .hero .corner.l{left:44px}.hero .corner.r{right:44px;text-align:right}
 
@@ -282,7 +292,7 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
 @media(max-width:1000px){.nav .mid{display:none}.nav .wrap{grid-template-columns:auto 1fr}.srv-row{grid-template-columns:1fr;gap:20px}.srv-row .im{height:240px}.steps{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:40px}.aim{height:360px;order:-1}.revs{grid-template-columns:1fr}}
 @media(max-width:700px){.wrap{padding:0 20px}.sec{padding:76px 0}.nav .wrap{height:74px}.nav img{height:44px}.nav .tel{display:none}
 .nav .pill{padding:9px 13px;font-size:10.8px;letter-spacing:.06em;gap:6px}.nav .wrap{gap:10px;padding:0 16px}
-.hero .mid{padding:104px 20px 0}.hero .corner{display:none}.steps{grid-template-columns:1fr}
+.hero .mid{padding:104px 20px 0}.hero .corner{display:none}.hero .lede{padding:14px 16px;border-radius:10px}.steps{grid-template-columns:1fr}
 .stats{grid-template-columns:repeat(2,1fr);gap:30px}.hrail{padding:0 20px 16px}.hhead{padding:0 20px;margin-bottom:24px}.keep i{width:80px}
 .sticky{right:12px;bottom:12px;padding:12px 18px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.melt,.reveal,.widen,.capa{opacity:1!important;transform:none!important;clip-path:none!important}.hsticky{position:static;height:auto}.hrail{overflow-x:auto;transform:none}}
@@ -293,7 +303,7 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(33.6px,3vw,
   <div class="wrap">
     <a href="/" aria-label="Turfli Design Build home"><img src="/assets/turfli-design-build-white.png" alt="Turfli Design Build" width="699" height="235"></a>
     <nav class="mid" aria-label="Main"><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Our work</a><a href="#about">About</a><a href="#reviews">Reviews</a></nav>
-    <div class="rt"><a class="tel" href="tel:+14804050725">(480) 405-0725</a><a class="pill" href="#start">Design consultation &rarr;</a></div>
+    <div class="rt"><a class="pill pill--call tel" href="tel:+14804050725"><span>Call us: (480) 405-0725</span></a><a class="pill pill--cta" href="#start"><span>Design consultation &rarr;</span></a></div>
   </div>
 </header>
 
