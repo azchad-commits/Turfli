@@ -19,6 +19,12 @@
 /assets/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
+# --- Scripts in /assets/ must NOT inherit the 30-day image cache above.
+# ghl-sync.js carries form forwarding and call tracking, so a change to it
+# has to reach returning visitors in minutes, not weeks.
+/assets/ghl-sync.js
+  Cache-Control: public, max-age=300, must-revalidate
+
 # --- Favicons / touch icons ---
 /favicon.ico
   Cache-Control: public, max-age=604800
