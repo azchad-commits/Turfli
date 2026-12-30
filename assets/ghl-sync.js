@@ -120,3 +120,36 @@
     true
   );
 })();
+
+/* ------------------------------------------------------------------
+   Turfli: GoHighLevel call tracking (number pool).
+
+   Loads the number pool script, which swaps the phone number shown on
+   the page for a tracking number so the call is attributed to the ad
+   or page that produced it. The call still rings the same line.
+
+   This lives here, rather than in each page, so every page that loads
+   this file gets call tracking. It is wrapped so that a failure here
+   can never affect the form forwarding above, and it skips a script
+   the page already loads directly.
+------------------------------------------------------------------ */
+(function () {
+  "use strict";
+
+  var SOURCES = [
+    "https://backend.leadconnectorhq.com/appengine/loc/f5CR8vY1MBaywM65vzUF/pool/6TYuQMao6ouVPh1VGE4e/number_pool.js",
+    "https://backend.leadconnectorhq.com/appengine/js/user_session.js"
+  ];
+
+  try {
+    SOURCES.forEach(function (src) {
+      if (document.querySelector('script[src="' + src + '"]')) return;
+      var s = document.createElement("script");
+      s.src = src;
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  } catch (e) {
+    /* silent: call tracking is never worth breaking a page for */
+  }
+})();
