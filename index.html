@@ -187,14 +187,6 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 .nav .tel{font-size:15.6px;font-weight:500}
 .nav .pill{padding:11px 20px;font-size:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .nav .pill:hover{background:#fff;color:var(--ink)}
-/* TURFLI-HEADER-LARGER — scoped to desktop so 701-1000px keeps current sizing */
-@media(min-width:1001px){
-.nav .wrap{height:108px;padding:0 40px;gap:18px}
-.nav img{height:74px}
-.nav .mid{gap:22px;font-size:14px;letter-spacing:.10em}
-.nav .pill{padding:13px 20px;font-size:13.5px;letter-spacing:.08em}
-.nav .pill--call{font-size:15px;padding:13px 22px;letter-spacing:.04em}
-}
 /* TURFLI-NAV-BUTTONS */
 .nav .pill--call{background:#fff;color:var(--ink);border-color:#fff;font-size:12.6px;font-weight:700;letter-spacing:.10em;padding:11px 20px}
 .nav .pill--call:hover{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
@@ -205,6 +197,14 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 @keyframes tfShine{0%{left:-75%}55%{left:135%}100%{left:135%}}
 @keyframes tfWave{0%{background-position:0% 50%}100%{background-position:300% 50%}}
 @keyframes tfGlow{0%,100%{box-shadow:0 0 0 0 rgba(232,120,31,.5),0 0 16px rgba(232,120,31,.4)}50%{box-shadow:0 0 0 8px rgba(232,120,31,0),0 0 30px rgba(232,120,31,.75)}}
+/* TURFLI-HEADER-LARGER — scoped to desktop so 701-1000px keeps current sizing */
+@media(min-width:1001px){
+.nav .wrap{height:108px;padding:0 40px;gap:18px}
+.nav img{height:74px}
+.nav .mid{gap:22px;font-size:14px;letter-spacing:.10em}
+.nav .pill{padding:13px 20px;font-size:13.5px;letter-spacing:.08em}
+.nav .pill--call{font-size:15px;padding:13px 22px;letter-spacing:.04em}
+}
 /* hero */
 .hero{position:relative;min-height:92vh;overflow:hidden;background:var(--ink)}
 .hero .bg{position:absolute;inset:0}
