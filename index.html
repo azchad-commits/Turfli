@@ -652,6 +652,31 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 #turfli-lp.tf-booking .consult .h2 em{font-family:var(--s);font-style:italic}
 @media(max-width:860px){#turfli-lp.tf-booking .consult{padding:0 0 64px}}
 
+/* ---- Theme the booking block to this page ----
+   The landing page runs this block on black with a tan accent and its own typeface.
+   Dropped straight under a photo hero on an ivory page it reads as a foreign slab,
+   so it is re-skinned here: light section, white card, this page's orange accent and
+   its display type. Only colour and type change; the layout is untouched. */
+#turfli-lp.tf-booking{--gold:#e8781f;--gold2:#cc660f;--line:#e6e6e6;--muted:#8e8e8e;--ink:#0a0a0a;--paper:#f7f7f5;--paper2:#efefec}
+#turfli-lp.tf-booking .on-dark{background:var(--ivory);color:var(--body)}
+#turfli-lp.tf-booking .consult{padding:96px 0}
+#turfli-lp.tf-booking .consult .intro .lbl,#turfli-lp.tf-booking .fcard .lbl{font-size:12px;font-weight:700;letter-spacing:.3em;color:var(--muted)}
+#turfli-lp.tf-booking .consult .intro p{color:var(--body)}
+#turfli-lp.tf-booking .consult .intro ul{border-top:1px solid var(--line)}
+#turfli-lp.tf-booking .consult .intro li{color:var(--body);border-bottom:1px solid var(--line)}
+#turfli-lp.tf-booking .consult .intro li b{color:var(--cta);font-weight:700}
+#turfli-lp.tf-booking .consult .intro .call{color:var(--body)}
+#turfli-lp.tf-booking .consult .intro .call a{color:var(--cta);font-weight:700}
+#turfli-lp.tf-booking .h2{font-family:var(--f);font-weight:900;letter-spacing:-.028em;color:var(--ink)}
+#turfli-lp.tf-booking .h2 em{font-family:var(--s);font-style:italic;font-weight:500;text-transform:none;letter-spacing:0;color:var(--cta)}
+#turfli-lp.tf-booking .fcard{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 56px rgba(10,10,10,.08)}
+#turfli-lp.tf-booking .switch{background:var(--ivory)}
+#turfli-lp.tf-booking .pbar{background:#eceae6}
+#turfli-lp.tf-booking .pbar i{background:var(--cta)}
+#turfli-lp.tf-booking .btn--ink{background:var(--ink);border-color:var(--ink);color:#fff}
+#turfli-lp.tf-booking input:focus-visible,#turfli-lp.tf-booking textarea:focus-visible{outline:2px solid var(--cta)}
+@media(max-width:860px){#turfli-lp.tf-booking .consult{padding:64px 0}}
+
 /* ---- Undo three homepage class names that reach into the booking card ----
    This page already uses .prog for its scroll-progress line, .pbar for the fixed
    progress bar pinned to the top of the window, and .nav for the sticky header.
@@ -664,7 +689,7 @@ h3.hd{font-size:clamp(26.4px,2.4vw,38.4px)}h3.hd .sc{font-size:clamp(30px,2.7vw,
 #turfli-lp .nav{position:static;top:auto;z-index:auto;background:none;color:inherit}
 
 /* ---- Trust badges: bolder and lifted onto their own band ---- */
-.trustband{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trustband{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .trust .bdg .ring{width:94px;height:94px;border:2px solid var(--ink);box-shadow:0 2px 0 0 rgba(10,10,10,.06)}
 .trust .bdg .ring b{font-size:27px;font-weight:900;color:var(--ink);letter-spacing:-.01em}
 .trust .bdg .ring span{font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--ink)}
